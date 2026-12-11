@@ -1,0 +1,27 @@
+{
+  "name": "js-starter",
+  "version": "1.0.0",
+  "description": "A starter template for Node.js projects",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --env-file-if-exists=.env --watch src/index.js",
+    "test": "vp test",
+    "test:watch": "vp test watch",
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
+    "format": "vp fmt",
+    "format:check": "vp fmt --check",
+    "check": "vp check && vp test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "vite-plus": "1.10.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000"
+  }
+}
